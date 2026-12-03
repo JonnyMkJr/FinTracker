@@ -1,6 +1,6 @@
 <?php
 // Shared setup: SQLite database (auto-created) + helpers.
-const CURRENCY = '$';   // change to 'K', '€', '£' ...
+const CURRENCY = 'ZMW';   // change to 'K', '€', '£' ...
 
 function db(): PDO {
     static $pdo = null;
